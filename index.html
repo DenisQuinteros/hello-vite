@@ -1,13 +1,65 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hola soy Denis</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menú Principal — Proyecto Diseño Web II</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #90caf9, #e3f2fd);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    h1 {
+      color: #0d47a1;
+      margin-bottom: 20px;
+    }
+
+    .menu {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      align-items: center;
+    }
+
+    a {
+      text-decoration: none;
+      background-color: #1976d2;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-size: 16px;
+      width: 250px;
+      text-align: center;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    a:hover {
+      background-color: #0d47a1;
+      transform: scale(1.05);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 20px;
+      font-size: 14px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <h1>Diseño Web II — Proyecto General</h1>
+  <div class="menu">
+    <a href="./index_sesion1.html" target="_blank">Sesión 1–3: JavaScript Básico</a>
+    <a href="./src/sesion4_dom/index.html" target="_blank">Sesión 4: DOM y Eventos</a>
+    <a href="./Sesion5_Git/index.html" target="_blank">Sesión 5: Git y Publicación</a>
+  </div>
+  <footer>Creado por Denis Quinteros © 2025</footer>
+</body>
 </html>
